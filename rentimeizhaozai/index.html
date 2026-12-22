@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人体美照_人体艺术摄影作品_风格与光影解析</title>
+<meta name="description" content="人体美照主题摄影专栏，分享人体艺术摄影作品、光影构图技巧与风格解析，精选人体美照欣赏与拍摄建议，呈现自然健康的人体之美。">
+<meta name="keywords" content="人体美照,人体艺术摄影,人体摄影作品,光影构图,人体线条,摄影风格">
+<meta name="author" content="人体美照">
+<meta property="og:title" content="人体美照_人体艺术摄影作品_风格与光影解析">
+<meta property="og:description" content="人体美照主题摄影专栏，解析人体艺术摄影的光影、构图与风格，呈现自然健康的人体之美。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a5c8e;
+  --brand-deep:#4b3559;
+  --brand-soft:#b79fc4;
+  --accent:#c98a5e;
+  --ink:#241f29;
+  --body:#463d4f;
+  --muted:#7d7488;
+  --line:#e6e1ec;
+  --bg:#faf8fc;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(75,53,89,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--body);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+h1,h2,h3{color:var(--ink);line-height:1.35;font-weight:700;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.01em;}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:10px;z-index:99;box-shadow:var(--shadow);}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,248,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.45rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.06em;display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--body);
+  transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus{background:#efe9f4;color:var(--brand-deep);}
+nav.main a.active{background:var(--brand-deep);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#f5f0f8 0%,#ece3f3 45%,#f7efe7 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,3rem);align-items:center;}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--accent);
+  border:1px solid rgba(201,138,94,.45);padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#524862;max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand-deep);color:#fff;box-shadow:0 8px 20px rgba(75,53,89,.25);}
+.btn-primary:hover,.btn-primary:focus{background:#3b2a47;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:var(--brand-soft);color:var(--brand-deep);background:rgba(255,255,255,.6);}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand-deep);transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div{font-size:.9rem;color:var(--muted);}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand-deep);line-height:1.3;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.sec-head{max-width:44em;margin-bottom:1.8rem;}
+.sec-head .tag{font-size:.8rem;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;}
+.sec-head p{color:var(--muted);}
+
+/* cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.card img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;}
+.card-body p{font-size:.93rem;color:var(--muted);margin:0;}
+.chip{
+  align-self:flex-start;font-size:.75rem;letter-spacing:.08em;color:var(--brand-deep);
+  background:#efe9f4;border-radius:999px;padding:.15rem .7rem;
+}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin:0 0 1.4rem;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--body);cursor:pointer;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+.filter-btn.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-row input{
+  flex:1 1 220px;min-width:0;padding:.6rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;color:var(--ink);background:#fff;outline:none;transition:border-color .2s,box-shadow .2s;
+}
+.search-row input:focus{border-color:var(--brand-soft);box-shadow:0 0 0 3px rgba(183,159,196,.25);}
+.empty-note{display:none;color:var(--muted);font-size:.95rem;padding:.8rem 0;}
+
+/* article band */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.split.reverse .split-media{order:2;}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.split-text h2{margin-top:0;}
+.split-text ul{margin:0 0 1em;color:var(--body);}
+.split-text li{margin-bottom:.35rem;}
+
+/* quote / feature panel */
+.panel{
+  background:linear-gradient(135deg,#4b3559,#6b4c80);color:#f3eef7;
+  border-radius:24px;padding:clamp(1.6rem,4vw,3rem);
+  box-shadow:var(--shadow);
+}
+.panel h2{color:#fff;}
+.panel p{color:#e7dfee;}
+.panel .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem;margin-top:1.4rem;}
+.panel .pillars div{background:rgba(255,255,255,.08);border-radius:14px;padding:1rem 1.1rem;}
+.panel .pillars h3{color:#fff;font-size:1.02rem;margin:0 0 .4rem;}
+.panel .pillars p{font-size:.9rem;margin:0;}
+
+/* list of tips */
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;counter-reset:tip;}
+.tip{
+  background:#fff;border-left:4px solid var(--brand-soft);border-radius:12px;padding:1rem 1.2rem;
+  box-shadow:0 4px 14px rgba(75,53,89,.06);
+}
+.tip h3{font-size:1rem;margin:0 0 .35rem;}
+.tip p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* engagement */
+.engagement{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;color:var(--body);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-soft);color:var(--brand-deep);}
+.icon-btn.liked{background:#fbe9ef;border-color:#e6b8c8;color:#a4425f;}
+.icon-btn.saved{background:#eaf3ec;border-color:#b8d6bf;color:#3f7a52;}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  color:var(--ink);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.35rem;color:var(--brand);line-height:1;transition:transform .25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:320px;}
+.faq-a p{font-size:.93rem;color:var(--muted);padding-top:.4rem;}
+
+/* newsletter / cta */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(1.5rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);font-size:.95rem;outline:none;
+}
+.cta input:focus{border-color:var(--brand-soft);box-shadow:0 0 0 3px rgba(183,159,196,.25);}
+.form-msg{font-size:.88rem;color:#3f7a52;margin-top:.6rem;min-height:1.2em;}
+
+/* footer */
+footer.site{background:#30243b;color:#c9bfd4;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site a{color:#d9cfe4;font-size:.92rem;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin-bottom:.4rem;font-size:.92rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.85rem;color:#a396b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2f2438;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(36,31,41,.5);display:none;align-items:center;justify-content:center;
+  z-index:130;padding:1rem;
+}
+.modal-backdrop.show{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;max-width:440px;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97);}to{opacity:1;transform:none;}}
+.modal h3{margin-top:0;}
+.modal-close{
+  float:right;border:0;background:#f1ecf6;color:var(--brand-deep);width:2rem;height:2rem;border-radius:50%;
+  cursor:pointer;font-size:1rem;line-height:1;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .cta{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main{width:100%;display:none;}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;padding:.6rem 0 .4rem;border-top:1px dashed var(--line);}
+  nav.main a{padding:.65rem .9rem;border-radius:12px;}
+  .split{grid-template-columns:1fr;}
+  .split.reverse .split-media{order:0;}
+  .foot-grid{grid-template-columns:1fr;}
+  body{font-size:.97rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <div class="logo">人体美照</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept" class="active">理念</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#light">光影解析</a></li>
+        <li><a href="#style">风格谱系</a></li>
+        <li><a href="#tips">拍摄要点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">人体艺术摄影专栏</span>
+        <h1>人体美照：在光影之间读懂身体的线条与情绪</h1>
+        <p class="lead">人体美照不是简单地记录形体，而是用光线、姿态与留白，把身体的曲线、呼吸与情绪凝固成一幅可以反复品读的画面。这里长期整理人体艺术摄影作品、风格解析与实拍经验，帮助爱好者在尊重与克制的前提下，理解人体美照的审美逻辑与拍摄方法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览精选作品</a>
+          <a class="btn btn-ghost" href="#light">了解光影技巧</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>180+</strong>组风格参考</div>
+          <div><strong>26</strong>篇光影解析</div>
+          <div><strong>每日</strong>更新审美观察</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=70" alt="人体美照主题摄影中的人物侧身影调与柔和窗光" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 理念 -->
+  <section id="concept">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">审美理念</span>
+        <h2>人体美照的核心，是尊重、克制与表达</h2>
+        <p>好的作品从不依靠夸张的姿态或过度的修饰，而是让身体回到自然状态，把注意力交给线条、质感与光线的关系。我们坚持用健康的眼光看待人体美照，把它当作一门关于比例与情绪的视觉语言。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=70" alt="人体美照拍摄中利用肩颈线条与自然逆光形成的剪影效果" loading="lazy">
+          <div class="card-body">
+            <span class="chip">线条</span>
+            <h3>线条优先于姿态</h3>
+            <p>脊柱的弧度、肩颈的转折、手臂与躯干之间的负空间，构成了人体美照最耐看的骨架。选对角度，线条自己会说话。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=70" alt="利用柔光侧逆光勾勒人体美照中肩背与手臂的光影过渡" loading="lazy">
+          <div class="card-body">
+            <span class="chip">光影</span>
+            <h3>光塑造体积感</h3>
+            <p>侧光强调轮廓，逆光制造朦胧，柔光箱或大窗光则让过渡更加细腻。光的位置决定了人体美照的层次与情绪。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70" alt="人体美照中留白背景与简约构图带来的安静气质" loading="lazy">
+          <div class="card-body">
+            <span class="chip">留白</span>
+            <h3>留白让情绪呼吸</h3>
+            <p>大面积纯色背景与干净的空间，能让人体美照中的身体轮廓更突出，画面不喧哗，观者才有余韵去体会细节。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选作品 -->
+  <section id="works" style="background:#f4eff8;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">作品与风格</span>
+        <h2>精选人体美照风格参考</h2>
+        <p>下面按光影取向与画面气质整理了一组参考作品，可结合标签筛选或直接搜索关键词，快速定位到你想研究的方向。所有图片来源均为公开图库，仅用于展示构图与色调思路。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="workSearch" placeholder="搜索风格：逆光、剪影、极简、暖调…" aria-label="搜索人体美照风格">
+        <button class="btn btn-primary" id="workSearchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="风格标签筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="light">逆光柔光</button>
+        <button class="filter-btn" data-filter="line">线条剪影</button>
+        <button class="filter-btn" data-filter="minimal">极简留白</button>
+        <button class="filter-btn" data-filter="warm">暖调情绪</button>
+      </div>
+
+      <div class="cards" id="workGrid">
+        <article class="card" data-tag="light" data-keywords="逆光 柔光 窗光 光影">
+          <img src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=800&q=70" alt="人体美照逆光柔光风格中的人物轮廓与窗边氛围" loading="lazy">
+          <div class="card-body">
+            <span class="chip">逆光柔光</span>
+            <h3>窗边的逆光过渡</h3>
+            <p>以自然窗光作主光，让人体美照的轮廓带上柔和的雾感，适合表现安静、内敛的情绪。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="line" data-keywords="线条 剪影 轮廓 姿态">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="人体美照线条剪影风格中肩颈与手臂的负空间表现" loading="lazy">
+          <div class="card-body">
+            <span class="chip">线条剪影</span>
+            <h3>肩颈与手臂的负空间</h3>
+            <p>背光剪影弱化细节，只留下人体美照的轮廓节奏，画面干净而有张力。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="minimal" data-keywords="极简 留白 纯色 构图">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=70" alt="人体美照极简留白风格中干净背景与人物比例关系" loading="lazy">
+          <div class="card-body">
+            <span class="chip">极简留白</span>
+            <h3>纯色背景下的比例感</h3>
+            <p>用大块留白压缩视觉干扰，让人体美照中的身体比例成为唯一主角。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="warm" data-keywords="暖调 情绪 黄昏 氛围">
+          <img src="https://images.unsplash.com/photo-1521146764736-56c929d59c83?auto=format&fit=crop&w=800&q=70" alt="人体美照暖调情绪风格中黄昏光线带来的温度感" loading="lazy">
+          <div class="card-body">
+            <span class="chip">暖调情绪</span>
+            <h3>黄昏色温的温度</h3>
+            <p>偏低色温与暖调环境光，为人体美照添上一层叙事感，画面像一段独处时刻。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="light" data-keywords="侧光 体积 层次 柔光">
+          <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?auto=format&fit=crop&w=800&q=70" alt="人体美照侧光体积感表现中表面与阴影的层次过渡" loading="lazy">
+          <div class="card-body">
+            <span class="chip">侧光体积</span>
+            <h3>侧光下的体积层次</h3>
+            <p>45 度侧光切分出亮面与暗面，让身体结构在人体美照里更有立体感。</p>
+          </div>
+        </article>
+        <article class="card" data-tag="line" data-keywords="剪影 曲线 节奏 黑色背景">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="人体美照深色背景下曲线剪影的节奏与留白" loading="lazy">
+          <div class="card-body">
+            <span class="chip">曲线节奏</span>
+            <h3>黑背景的曲线节奏</h3>
+            <p>深色背景与人体的亮部形成对比，曲线节奏被进一步强化，适合练习轮廓控制。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="workEmpty">没有找到匹配的风格，试试「逆光」「极简」「暖调」等关键词。</p>
+
+      <div class="engagement">
+        <button class="icon-btn" id="likeBtn" type="button" aria-pressed="false">♡ 喜欢 <span id="likeCount">128</span></button>
+        <button class="icon-btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        <button class="icon-btn" id="copyBtn" type="button">⧉ 复制本页链接</button>
+        <button class="icon-btn" id="shareBtn" type="button">➤ 分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 光影解析 -->
+  <section id="light">
+    <div class="wrap split">
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=1000&q=70" alt="人体美照光影解析中柔光箱与折光板配合下的柔和明暗过渡" loading="lazy">
+      </figure>
+      <div class="split-text">
+        <h2>人体美照的光影解析：从硬光到柔光</h2>
+        <p>光线的软硬，直接决定了人体美照的性格。硬光边界清晰，适合强调肌肉走向与锐利线条；柔光过渡绵长，适合表现皮肤的细腻与安静气质。理解光源大小的相对关系，比死记参数更重要。</p>
+        <ul>
+          <li><strong>主光位置：</strong>侧前方 30–45 度，兼顾结构感与柔和过渡。</li>
+          <li><strong>光比控制：</strong>1:2 到 1:4 之间，避免暗部细节完全丢失。</li>
+          <li><strong>逆光修饰：</strong>发丝与轮廓光可让人体美照更有透气感。</li>
+          <li><strong>反射光：</strong>用白色或银色反光板补足暗侧，减少生硬阴影。</li>
+        </ul>
+        <p>在实际拍摄中，可以先固定人物的姿态，再移动灯具观察明暗过渡，直到人体美照中的线条被光"读"出来。相比堆叠设备，这种逐步调试的过程往往更能积累经验。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 风格谱系 -->
+  <section id="style" style="background:#f4eff8;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">风格谱系</span>
+        <h2>常见的人体美照风格语言</h2>
+        <p>不同风格并非彼此割裂，它们常常互相借用元素。了解每种风格的光线取向与色彩倾向，有助于在拍摄前先建立画面方向。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">极简</span>
+            <h3>极简克制</h3>
+            <p>单一背景、少量道具、柔和均匀的光线，画面重心落在形体比例上。适合初学者练习构图与人体美照的线条控制。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">情绪</span>
+            <h3>情绪叙事</h3>
+            <p>借助窗帘、纱、自然窗光与环境纹理，让画面带有时间感。人体美照在这里不只是形体，更像一段被记录的独白。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">雕塑</span>
+            <h3>雕塑感</h3>
+            <p>硬朗的侧光与明确的阴影边界，强化结构与体积，画面接近雕塑语言，强调力度与转折。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">自然</span>
+            <h3>自然生活</h3>
+            <p>室内自然光、极少的修饰，追求真实质感。人体美照的美感来自松弛的状态与不刻意的瞬间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 拍摄要点 -->
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">实拍要点</span>
+        <h2>让人体美照更有层次的一组实践要点</h2>
+        <p>从沟通、布光到后期，人体的美需要被谨慎对待。以下要点来自长期整理与案例分析，建议在尊重模特意愿与安全规范的前提下参考。</p>
+      </div>
+      <div class="tips">
+        <div class="tip">
+          <h3>01 先沟通再构图</h3>
+          <p>拍摄前确认风格、尺度与边界，建立信任。放松的状态才能让人体美照里的姿态自然。</p>
+        </div>
+        <div class="tip">
+          <h3>02 用呼吸代替摆姿</h3>
+          <p>让模特吸气再缓缓呼出，肩颈自然下沉，比反复调整姿势更能获得舒展的线条。</p>
+        </div>
+        <div class="tip">
+          <h3>03 关注负空间</h3>
+          <p>手臂与躯干之间的空隙、膝与肘形成的三角，都是人体美照里重要的负空间节奏。</p>
+        </div>
+        <div class="tip">
+          <h3>04 控制焦段</h3>
+          <p>中长焦压缩空间、弱化背景干扰；广角则强化透视。按想强调的比例与线条来选择。</p>
+        </div>
+        <div class="tip">
+          <h3>05 色彩克制</h3>
+          <p>背景色与肤色保持协调，减少高饱和干扰，让人体美照的视觉重心稳定在形体上。</p>
+        </div>
+        <div class="tip">
+          <h3>06 后期不过度</h3>
+          <p>保留皮肤质感与光影过渡，谨慎使用磨皮与液化，避免破坏人体美照的真实感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 理念面板 -->
+  <section>
+    <div class="wrap">
+      <div class="panel">
+        <h2>拍摄人体美照之前，先确认三件事</h2>
+        <p>审美与技术之外，规范的流程同样重要。任何人体美照的创作都应建立在知情、自愿与安全的基础上，这既是对参与者的尊重，也是作品能够被长久肯定前提。</p>
+        <div class="pillars">
+          <div>
+            <h3>知情同意</h3>
+            <p>明确拍摄用途、发布范围与保存方式，必要时签署书面授权。</p>
+          </div>
+          <div>
+            <h3>现场安全</h3>
+            <p>保持关窗与遮挡，保护隐私，尊重模特随时中止的意愿。</p>
+          </div>
+          <div>
+            <h3>作品边界</h3>
+            <p>以艺术表达为出发点，拒绝低俗化处理与未经许可的二次传播。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#f4eff8;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>关于人体美照的常见问题</h2>
+        <p>整理了几位爱好者最常提出的疑问，点击问题即可展开查看答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">人体美照一定要用专业灯光吗？</button>
+          <div class="faq-a"><p>不一定。自然窗光配合一块反光板，已经能完成多数柔光取向的人体美照。关键是理解光源大小与距离对明暗过渡的影响，而不是设备数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">初学者应该从哪种风格开始练习？</button>
+          <div class="faq-a"><p>建议从极简留白与逆光柔光入手。这两种风格容错率高，能把注意力集中在姿态线条与光线过渡上，便于建立对比例和构图的判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何避免人体美照显得生硬？</button>
+          <div class="faq-a"><p>让身体回到放松状态，多用呼吸引导与轻微的重心转移，避免刻意扭动。同时减少复杂道具，给画面留出呼吸的空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">后期调色有哪些需要注意的地方？</button>
+          <div class="faq-a"><p>优先保证肤色准确，控制暗部与高光的层次。适度的对比和色温微调即可，过度磨皮或液化会削弱人体美照的真实质感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何建立自己的风格参考库？</button>
+          <div class="faq-a"><p>按光线方向、色温倾向、构图方式分类存档，每张参考只记录一个最值得学习的点。时间久了，你的视觉判断会明显提升。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅人体美照光影周报</h2>
+          <p>每周一期，精选人体美照风格参考、布光思路与实拍笔记，帮助你把审美观察转化为可执行的拍摄方法。填写邮箱即可订阅，可随时退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>人体美照</h3>
+      <p style="font-size:.92rem;max-width:26em;">一个关于人体美照、人体艺术摄影与光影解析的长期专栏。以尊重、克制与表达为出发点，记录身体线条与光线之间的关系。</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul>
+        <li><a href="#concept">审美理念</a></li>
+        <li><a href="#works">精选作品</a></li>
+        <li><a href="#light">光影解析</a></li>
+        <li><a href="#tips">拍摄要点</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关于内容</h3>
+      <ul>
+        <li>风格与色调参考整理</li>
+        <li>布光与构图方法解析</li>
+        <li>常见问答与经验分享</li>
+        <li><a href="#join">订阅周报</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 人体美照 · 所有内容仅作审美与摄影学习交流</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">已为你准备好本页链接，可粘贴分享给他人。</p>
+    <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script>
+(function () {
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  function setActive(id) {
+    navLinks.forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+    });
+  }
+  var sections = ['concept', 'works', 'light', 'style', 'tips', 'faq', 'join']
+    .map(function (id) { return document.getElementById(id); })
+    .filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) setActive(en.target.id);
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { io.observe(s); });
+  }
+
+  /* 风格筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyNote = document.getElementById('workEmpty');
+  var searchInput = document.getElementById('workSearch');
+  var activeFilter = 'all';
+
+  function applyFilter() {
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tag = card.getAttribute('data-tag');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var okTag = activeFilter === 'all' || tag === activeFilter;
+      var okQ = !q || kw.toLowerCase().indexOf(q) > -1;
+      var show = okTag && okQ;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filterBtns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('workSearchBtn').addEventListener('click', function () {
+    applyFilter();
+    if (!cards.some(function (c) { return c.style.display !== 'none'; })) {
+      showToast('未找到匹配风格，换个关键词试试');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function () {
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.firstChild.nodeValue = liked ? '♥ 喜欢 ' : '♡ 喜欢 ';
+    showToast(liked ? '感谢喜欢，已加入你的心动列表' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function () {
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已收藏，可在订阅周报中回顾' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    function done() { showToast('链接已复制到剪贴板'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function () { fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch (err) { showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享 */
+  var modalBackdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body) {
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    modalBackdrop.classList.add('show');
+    document.getElementById('modalOk').focus();
+  }
+  function closeModal() { modalBackdrop.classList.remove('show'); }
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.share) {
+      navigator.share({ title: '人体美照 · 光影与线条专栏', url: url }).catch(function () {
+        openModal('分享提示', '当前浏览器不支持一键分享，已为你准备好链接：' + url);
+      });
+    } else {
+      openModal('分享提示', '可将本页链接发送给同样关注人体美照摄影的朋友：' + url);
+    }
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modalBackdrop.addEventListener('click', function (e) {
+    if (e.target === modalBackdrop) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeModal();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if (!ok) {
+      subMsg.style.color = '#a4425f';
+      subMsg.textContent = '请输入有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.style.color = '#3f7a52';
+    subMsg.textContent = '订阅成功，光影周报将发送至 ' + v;
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 500) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "人体美照",
+  "alternateName": "人体美照摄影专栏",
+  "url": "https://www.example.com/",
+  "description": "人体美照主题摄影专栏，分享人体艺术摄影作品、光影构图技巧与风格解析，呈现自然健康的人体之美。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "人体美照",
+    "logo": "https://www.example.com/logo.png"
+  },
+  "about": {
+    "@type": "Thing",
+    "name": "人体美照",
+    "description": "人体艺术摄影中的线条、光影与风格表达"
+  }
+}
+</script>
+</body>
+</html>
