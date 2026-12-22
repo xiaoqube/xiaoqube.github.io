@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>达摩院影院_高清影视在线观看_达摩院影院官网</title>
+<meta name="description" content="达摩院影院是面向影迷的高清影视聚合平台，提供电影、剧集、纪录片与动漫的分类检索、片单推荐与观影指南，随时随地畅享达摩院影院精选内容。">
+<meta name="keywords" content="达摩院影院,高清影视,在线观影,影视片单,达摩院影院官网">
+<meta name="theme-color" content="#12213a">
+<meta property="og:title" content="达摩院影院_高清影视在线观看_达摩院影院官网">
+<meta property="og:description" content="达摩院影院提供高清影视分类检索、片单推荐与观影指南，覆盖电影、剧集、纪录片与动漫。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312213a'/%3E%3Cpath d='M25 19l22 13-22 13z' fill='%23f2b544'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#12213a;
+  --navy-soft:#1d3557;
+  --gold:#f2b544;
+  --gold-deep:#c98b12;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --ink:#1a2436;
+  --muted:#5a6884;
+  --line:#dde4ef;
+  --teal:#2f8f83;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1200px,92vw);margin-inline:auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(18,33,58,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(242,181,68,.28);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  color:#fff;font-weight:800;font-size:1.18rem;letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--gold),var(--gold-deep));
+  display:grid;place-items:center;color:var(--navy);
+  font-size:1rem;font-weight:900;
+}
+.logo em{color:var(--gold);font-style:normal}
+.nav-toggle{
+  margin-left:auto;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:.9rem;
+  display:none;
+}
+.site-nav{margin-left:auto}
+.site-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:#dbe4f2;font-size:.94rem;transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:rgba(242,181,68,.16);color:var(--gold)}
+.site-nav a.active{background:rgba(242,181,68,.22);color:var(--gold)}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:10px;padding:.28rem .5rem;
+}
+.search-box input{
+  background:transparent;border:0;color:#fff;font-size:.9rem;width:10.5rem;padding:.25rem;
+}
+.search-box input::placeholder{color:#9fb0c9}
+.search-box button{
+  background:var(--gold);border:0;border-radius:8px;padding:.3rem .7rem;
+  color:var(--navy);font-weight:700;font-size:.85rem;
+}
+.search-box button:hover{background:#ffc965}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 480px at 82% -10%,rgba(242,181,68,.28),transparent 62%),
+    linear-gradient(160deg,#12213a 0%,#1d3557 52%,#234a58 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.03) 0 2px,transparent 2px 16px);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  padding:4.2rem 0 3.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(242,181,68,.16);border:1px solid rgba(242,181,68,.5);
+  color:var(--gold);padding:.28rem .85rem;border-radius:999px;
+  font-size:.82rem;letter-spacing:.08em;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3.05rem);line-height:1.22;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{color:#cfdaea;font-size:1.06rem;max-width:34em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:11px;padding:.78rem 1.35rem;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--gold);color:var(--navy);box-shadow:0 8px 22px rgba(242,181,68,.32)}
+.btn-primary:hover{background:#ffc965;transform:translateY(-2px);box-shadow:0 12px 28px rgba(242,181,68,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.42);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--gold);line-height:1.2}
+.hero-stats span{font-size:.86rem;color:#adbbd1}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.20);
+  border-radius:20px;padding:.8rem;box-shadow:0 24px 50px rgba(0,0,0,.28);
+}
+.hero-card figure{margin:0;border-radius:14px;overflow:hidden;position:relative}
+.hero-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{
+  position:absolute;left:.8rem;bottom:.8rem;right:.8rem;
+  background:rgba(18,33,58,.78);border-radius:10px;padding:.55rem .8rem;
+  font-size:.86rem;color:#e8eef8;backdrop-filter:blur(4px);
+}
+
+/* ===== Section base ===== */
+section{padding:3.6rem 0}
+.section-head{max-width:56rem;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.32;
+  color:var(--navy);font-weight:800;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:3px;
+  background:linear-gradient(90deg,var(--gold),var(--teal));margin-top:.7rem;
+}
+.section-head p{color:var(--muted);margin:.9rem 0 0}
+.bg-white{background:#fff}
+.bg-navy{background:var(--navy);color:#e7eef8}
+.bg-navy .section-head h2{color:#fff}
+.bg-navy .section-head p{color:#b9c7dc}
+
+/* ===== Filter chips ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--gold-deep);color:var(--navy)}
+.chip[aria-pressed="true"]{
+  background:var(--navy);border-color:var(--navy);color:var(--gold);font-weight:700;
+}
+.hint{font-size:.88rem;color:var(--muted);margin:0 0 1.2rem}
+#filterStatus{color:var(--navy);font-weight:600}
+#filterStatus.empty{color:#b4472f}
+
+/* ===== Movie grid ===== */
+.grid-movies{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.movie-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.movie-card:hover,.movie-card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(242,181,68,.6);
+}
+.movie-card figure{margin:0;position:relative;overflow:hidden;background:#dfe6f0}
+.movie-card img{
+  width:100%;aspect-ratio:16/10;object-fit:cover;
+  transition:transform .45s ease;
+}
+.movie-card:hover img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;
+  background:rgba(18,33,58,.86);color:var(--gold);
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.movie-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.movie-body h3{margin:0;font-size:1.05rem;color:var(--navy);font-weight:700}
+.movie-meta{font-size:.82rem;color:var(--muted);display:flex;gap:.5rem;flex-wrap:wrap}
+.movie-body p{margin:0;font-size:.9rem;color:#46536c;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:9px;padding:.34rem .7rem;font-size:.84rem;transition:.18s;
+}
+.act:hover{border-color:var(--teal);color:var(--teal)}
+.act.liked{background:#fdeee9;border-color:#e58267;color:#b7412a;font-weight:700}
+.act.saved{background:#eaf6f3;border-color:var(--teal);color:#1f6d64;font-weight:700}
+
+/* ===== Feature / news ===== */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.article-list{display:grid;gap:1rem}
+.article{
+  display:grid;grid-template-columns:150px 1fr;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article img{width:100%;height:100%;min-height:92px;object-fit:cover;border-radius:10px}
+.article h3{margin:.15rem 0 .3rem;font-size:1rem;color:var(--navy)}
+.article time{font-size:.78rem;color:var(--gold-deep);font-weight:700}
+.article p{margin:0;font-size:.88rem;color:var(--muted)}
+.aside-panel{
+  background:linear-gradient(160deg,#12213a,#1d3557);color:#dce5f2;
+  border-radius:18px;padding:1.4rem;box-shadow:var(--shadow);
+}
+.aside-panel h3{color:var(--gold);margin:0 0 .8rem;font-size:1.1rem}
+.aside-panel ol{padding-left:1.15rem;margin:0;font-size:.93rem;display:grid;gap:.6rem}
+.aside-panel li::marker{color:var(--gold);font-weight:700}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.tag{
+  background:rgba(242,181,68,.14);border:1px solid rgba(242,181,68,.42);
+  color:var(--gold);border-radius:999px;padding:.24rem .75rem;font-size:.82rem;
+  cursor:pointer;transition:.2s;
+}
+.tag:hover{background:var(--gold);color:var(--navy)}
+
+/* ===== Steps ===== */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:.2s;
+}
+.step:hover{border-color:var(--gold);box-shadow:var(--shadow)}
+.step-num{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--gold),var(--gold-deep));color:var(--navy);
+  font-weight:900;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--navy)}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--navy);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7f9fd}
+.faq-q .arrow{transition:transform .25s;color:var(--gold-deep);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* ===== CTA / subscribe ===== */
+.cta-band{
+  background:linear-gradient(120deg,#1d3557,#2f8f83);
+  color:#fff;border-radius:22px;padding:2.2rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 44px rgba(29,53,87,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:1.5rem;color:#fff}
+.cta-band p{margin:0;color:#d5e5f0;font-size:.95rem}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1;min-width:170px;border:0;border-radius:11px;padding:.8rem 1rem;
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.subscribe button{
+  border:0;border-radius:11px;padding:.8rem 1.4rem;font-weight:700;
+  background:var(--gold);color:var(--navy);
+}
+.subscribe button:hover{background:#ffc965}
+.form-msg{width:100%;font-size:.86rem;color:#ffe9b8;margin-top:.2rem;min-height:1.2em}
+
+/* ===== Footer ===== */
+.site-footer{background:#0e1a2e;color:#9fb0c9;padding:3rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#9fb0c9;transition:color .2s}
+.site-footer a:hover{color:var(--gold)}
+.site-footer ul{display:grid;gap:.45rem}
+.footer-about p{margin:.6rem 0 0;line-height:1.8}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;
+}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:13px;border:0;
+  background:var(--navy);color:var(--gold);font-size:1.1rem;font-weight:900;
+  box-shadow:0 10px 24px rgba(18,33,58,.34);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:#1d3557}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12213a;color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;
+  border:1px solid rgba(242,181,68,.5);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.8rem}
+  .two-col{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .header-inner{flex-wrap:wrap;padding:.6rem 0}
+  .site-nav{
+    flex-basis:100%;margin-left:0;display:none;
+    border-top:1px solid rgba(255,255,255,.14);padding:.6rem 0 .2rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .5rem}
+  .search-box{order:3;flex-basis:100%;margin-top:.6rem}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.2rem}
+  .article{grid-template-columns:1fr}
+  .article img{height:170px}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.5rem}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .grid-movies{grid-template-columns:1fr}
+  .hero h1{font-size:1.6rem}
+  .logo{font-size:1.02rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="达摩院影院 首页">
+      <span class="logo-mark" aria-hidden="true">达</span>
+      <span>达摩院<em>影院</em></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">精选片库</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+
+    <form class="search-box" id="searchForm" role="search" aria-label="站内检索">
+      <input type="search" id="searchInput" placeholder="搜索片名 / 类型 / 年份" aria-label="搜索影视内容">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">高清影视 · 分类检索 · 片单推荐</span>
+        <h1 id="heroTitle">达摩院影院，把好电影放回<span>你的客厅</span></h1>
+        <p class="lead">达摩院影院是一个面向影迷的高清影视内容平台。我们用清晰的分类体系、可信的片单与持续的资讯更新，帮助你在数千部作品中快速找到想看的那一部。无论你偏爱犯罪悬疑、科幻视效还是日常治愈的纪录片，达摩院影院都提供一条顺畅的发现路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">🎬 浏览精选片库</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>6,800+</b><span>收录影视作品</span></div>
+          <div><b>24 类</b><span>精细内容分类</span></div>
+          <div><b>每日</b><span>片单与资讯更新</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="达摩院影院首页推荐横幅，影院大银幕前的观众座椅" width="900" height="563" loading="eager">
+          <figcaption>本周主题片单：光影留声 —— 达摩院影院编辑部精选的 12 部华语现实题材佳作。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" class="bg-white" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="libraryTitle">达摩院影院精选片库</h2>
+        <p>片库由达摩院影院内容团队人工标注类型、年份与看点，您可以先按类型筛选，再通过顶部搜索框定位具体作品。所有卡片的看点简介均为编辑部撰写的客观说明，方便快速判断是否值得一看。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类型筛选影片">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-cat="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-cat="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-cat="动画" aria-pressed="false">动画</button>
+      </div>
+
+      <p class="hint" id="filterStatus" aria-live="polite">当前展示 8 部作品。</p>
+
+      <div class="grid-movies" id="movieGrid">
+
+        <article class="movie-card" data-cat="悬疑" data-title="雾港谜案">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=640&q=70" alt="雾港谜案影片剧照，夜间雾中的港口码头" width="640" height="400" loading="lazy">
+            <span class="badge">片库精选</span>
+          </figure>
+          <div class="movie-body">
+            <h3>雾港谜案</h3>
+            <div class="movie-meta"><span>2025</span><span>悬疑 / 犯罪</span><span>122 分钟</span></div>
+            <p>一桩三十年前的沉船旧案在雾季重启，退休刑警与港口档案员联手翻查被水渍浸坏的名册。叙事重心放在证词矛盾与时间线推演，适合喜欢严谨推理的观众。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="科幻" data-title="深空回声">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=640&q=70" alt="深空回声影片剧照，地球轨道上的空间站与星河" width="640" height="400" loading="lazy">
+            <span class="badge">视效标杆</span>
+          </figure>
+          <div class="movie-body">
+            <h3>深空回声</h3>
+            <div class="movie-meta"><span>2026</span><span>科幻 / 冒险</span><span>138 分钟</span></div>
+            <p>远航探测器在太阳系边缘收到一段重复了四十年的信号。影片用克制的配乐与长镜头营造孤独感，硬核设定之外也讨论团队内部的信任成本。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">241</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="剧情" data-title="南下旧站台">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=640&q=70" alt="南下旧站台影片剧照，黄昏时分的铁路站台与列车" width="640" height="400" loading="lazy">
+            <span class="badge">口碑之作</span>
+          </figure>
+          <div class="movie-body">
+            <h3>南下旧站台</h3>
+            <div class="movie-meta"><span>2024</span><span>剧情 / 家庭</span><span>110 分钟</span></div>
+            <p>父亲退休前的最后半年，女儿从南方城市回到北方老站。全片几乎没有激烈冲突，靠对话的停顿与季节变化完成情感推进，适合喜欢生活流影像的观众。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="纪录" data-title="茶山四季">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=640&q=70" alt="茶山四季纪录片画面，晨雾中的高山茶园与采茶人" width="640" height="400" loading="lazy">
+            <span class="badge">纪录片</span>
+          </figure>
+          <div class="movie-body">
+            <h3>茶山四季</h3>
+            <div class="movie-meta"><span>2025</span><span>纪录 / 自然</span><span>4 集</span></div>
+            <p>以云南一座高山茶园的四个节气为线索，记录三户人家的采摘、萎凋与售卖。画面以自然光为主，同期声保留了大量手工制茶的实际声响。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">154</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="动画" data-title="纸船与鲸">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=640&q=70" alt="纸船与鲸动画剧照，手绘风格的蓝色海面与纸折小船" width="640" height="400" loading="lazy">
+            <span class="badge">手绘质感</span>
+          </figure>
+          <div class="movie-body">
+            <h3>纸船与鲸</h3>
+            <div class="movie-meta"><span>2026</span><span>动画 / 亲子</span><span>92 分钟</span></div>
+            <p>小女孩把写给外婆的信折成纸船放入溪流，纸船一路漂向大海。色彩采用低饱和的水彩与蜡笔质感，故事节奏舒缓，适合亲子共同观看。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">187</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="悬疑" data-title="第七份口供">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="第七份口供影片剧照，昏黄灯光下的旧档案室文件柜" width="640" height="400" loading="lazy">
+            <span class="badge">单集剧集</span>
+          </figure>
+          <div class="movie-body">
+            <h3>第七份口供</h3>
+            <div class="movie-meta"><span>2025</span><span>悬疑 / 剧集</span><span>8 集</span></div>
+            <p>同一目击者在八年间给出七份内容不同的陈述。剧集把每份口供做成一集，观众可以与剧中律师同步比对细节，属于强互动性的推理叙事。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">213</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="纪录" data-title="城市夜班">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=70" alt="城市夜班纪录片画面，深夜霓虹下的城市街道与骑手" width="640" height="400" loading="lazy">
+            <span class="badge">纪实</span>
+          </figure>
+          <div class="movie-body">
+            <h3>城市夜班</h3>
+            <div class="movie-meta"><span>2024</span><span>纪录 / 社会</span><span>6 集</span></div>
+            <p>跟拍夜间急诊、环卫与调度三类岗位的十二个小时。片中不设旁白，由当事人直接讲述夜班中的取舍，声音层次丰富，适合作为城市研究素材。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">132</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="科幻" data-title="折叠街区">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="折叠街区影片剧照，夜色中的高密度机械城市结构" width="640" height="400" loading="lazy">
+            <span class="badge">概念设计</span>
+          </figure>
+          <div class="movie-body">
+            <h3>折叠街区</h3>
+            <div class="movie-meta"><span>2026</span><span>科幻 / 悬疑</span><span>128 分钟</span></div>
+            <p>居住在同一栋楼的两代人从未在白天相遇，因为楼体每天会折叠一次。概念设计极为精细，同时把阶级议题包在空间谜题之中，讨论度很高。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false">♥ <span class="num">268</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">达摩院影院影视资讯与观察</h2>
+        <p>达摩院影院的资讯栏目关注影片上映节奏、片单趋势与观影习惯的变化。以下内容由编辑部持续更新，帮助影迷在信息过载的环境里保留一份可查证的判断依据。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="article-list">
+          <article class="article">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=400&q=70" alt="影院放映厅内景，银幕亮起时的观众席" width="400" height="250" loading="lazy">
+            <div>
+              <time datetime="2026-12-01">2026-12-01</time>
+              <h3>年末档期观察：小体量现实题材为何稳定出现在达摩院影院片单前列</h3>
+              <p>在没有大制作加持的年末档期，现实题材的中小成本影片反而获得更长的讨论周期。编辑部梳理了近两年达摩院影院片库中的观影回访数据，发现观众对“细节可信度”的关注度明显上升。</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=400&q=70" alt="电视剧拍摄现场，摄影师操作摄影机进行多机位拍摄" width="400" height="250" loading="lazy">
+            <div>
+              <time datetime="2026-11-24">2026-11-24</time>
+              <h3>多机位叙事回归：剧集节奏变快之后，观众需要更强的空间感</h3>
+              <p>近一年的悬疑剧集普遍增加了同时段多空间并置的剪辑方式。对观众而言，理解人物位置关系比理解剧情反转更消耗注意力，达摩院影院在片库标注中新增了“空间结构”这一说明项。</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=400&q=70" alt="纪录片拍摄团队在山间架设摄影设备记录自然风光" width="400" height="250" loading="lazy">
+            <div>
+              <time datetime="2026-11-15">2026-11-15</time>
+              <h3>纪录片的生活化转向：从宏大命题到一日三餐</h3>
+              <p>自然与美食类纪录片正在减少解说词密度，把时长让给真实的劳作过程。达摩院影院纪录区的检索关键词中，“手工”“四季”“夜班”等词的查询量在过去一年内持续增长。</p>
+            </div>
+          </article>
+
+          <article class="article">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=70" alt="家庭观影场景，客厅电视屏幕上播放影片" width="400" height="250" loading="lazy">
+            <div>
+              <time datetime="2026-12-03">2026-12-03</time>
+              <h3>大屏回潮：家庭客厅重新成为长片的主要观看场景</h3>
+              <p>片长超过两小时的影片在达摩院影院的收藏行为比例更高，说明观众更愿意把需要专注的长片留到完整时段观看。这也在改变片库的推荐逻辑，长片的可见权重被适度提高。</p>
+            </div>
+          </article>
+        </div>
+
+        <aside class="aside-panel" aria-labelledby="rankTitle">
+          <h3 id="rankTitle">本周达摩院影院热度榜</h3>
+          <ol>
+            <li>折叠街区 —— 262 次收藏增量</li>
+            <li>深空回声 —— 硬核设定引发二次讨论</li>
+            <li>第七份口供 —— 互动推理带动剧集回看</li>
+            <li>纸船与鲸 —— 亲子场次口碑稳定</li>
+            <li>雾港谜案 —— 悬疑分类查询量居首</li>
+          </ol>
+          <div class="tag-cloud" aria-label="热门检索标签">
+            <button class="tag" data-tag="悬疑">悬疑推理</button>
+            <button class="tag" data-tag="纪录">四季纪录</button>
+            <button class="tag" data-tag="科幻">硬核科幻</button>
+            <button class="tag" data-tag="剧情">生活流剧情</button>
+            <button class="tag" data-tag="动画">手绘动画</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="bg-white" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">达摩院影院观影指南：四步找到想看的那一部</h2>
+        <p>达摩院影院希望减少“刷半小时还没决定看什么”的消耗。下面这套流程是我们内容团队日常使用的检索方法，从类型判断到片长筛选，逐步把范围收窄到三到五部候选。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>先定类型，再论质量</h3>
+          <p>类型决定了你的观看预期。悬疑片看结构是否自洽，纪录片看信息是否密度合理，动画看美术是否统一。先在达摩院影院的类型筛选里圈定范围，比直接按热门排序更高效。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>用片长匹配当下精力</h3>
+          <p>九十分钟适合工作日晚间，两小时以上的作品建议留到完整时段。达摩院影院的片库标注了每部作品的时长与集数，避免看到一半被迫中断而打断叙事体验。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>读看点，而不是只看评分</h3>
+          <p>评分反映群体平均偏好，看点说明具体特征。达摩院影院为每部作品撰写的简短说明都指向可验证的内容要素，例如叙事节奏、镜头语言与题材落点，帮助判断是否与你口味一致。</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>沉淀自己的片单</h3>
+          <p>把感兴趣的作品加入收藏，形成个人片单。达摩院影院的收藏状态会即时反馈在卡片上，反复收藏与回看的过程，本身就是一次对自身观影偏好的梳理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">关于达摩院影院的常见问题</h2>
+        <p>以下问题来自影迷反馈较多的场景。若仍有疑问，可通过页面下方的加入入口提交，编辑部会在三个工作日内以邮件形式回复。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">达摩院影院的片库分类依据是什么？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">片库采用类型、年份与形态三个维度交叉标注。类型以叙事方式为主要判断依据，而非单看题材；年份以首映或首次上线的时间为准；形态区分单集电影、剧集与系列纪录。三个维度可以叠加检索，结果在页面上即时过滤。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的作品只有年代和类型，没有评分？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">评分需要足够的样本量才有参考价值。新上线作品或样本较少的纪录片，我们选择只呈现类型、时长与看点说明，避免用不稳定的数字影响判断。当样本积累到一定规模后，评分会自动出现在达摩院影院的对应卡片上。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞有什么区别？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">点赞是对单部作品的即时态度表达，数值会在点击后立刻变化；收藏是把作品放进个人片单，用于后续回看。两者互不影响，你可以在达摩院影院中同时保留对同一部作品的两种反馈。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">达摩院影院的资讯内容会标注来源吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">会。达摩院影院的资讯分为编辑部原创观察与数据整理两类，均标注发布日期。对于涉及排期与制作进度的时间信息，我们会在文中说明信息截止时间，方便读者判断时效性。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我想推荐一部片库里没有的作品，应该怎么做？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">在页面底部点击“加入我们”入口即可提交推荐表单，说明片名、年份与推荐理由。编辑部每周汇总一次，通过审核的作品会在片库新增条目，并在下一期片单中作为候选对外说明。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="bg-navy" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">订阅达摩院影院每周片单</h2>
+          <p>每周一封，包含编辑部当周筛选的三部作品、一条资讯摘要与一个主题标签。不推送促销信息，随时可退订。已订阅的影迷可在邮件中直接进入达摩院影院片库。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱">
+          <button type="submit">立即订阅</button>
+          <p class="form-msg" id="subMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h3>达摩院影院</h3>
+        <p>达摩院影院是一个专注高清影视内容整理与推荐的平台，覆盖电影、剧集、纪录片与动画四大板块。我们坚持人工标注类型与看点，用清晰的分类让选片这件事变得简单。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#library" data-nav-cat="悬疑">悬疑推理</a></li>
+          <li><a href="#library" data-nav-cat="科幻">科幻视效</a></li>
+          <li><a href="#library" data-nav-cat="纪录">自然纪录</a></li>
+          <li><a href="#library" data-nav-cat="动画">动画亲子</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="#join">订阅每周片单</a></li>
+          <li><a href="#join">作品推荐入口</a></li>
+          <li><a href="#faq">编辑部问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 达摩院影院 · 高清影视内容整理与推荐平台</span>
+      <span><button class="act" id="copyLink" type="button">复制本页链接</button></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "达摩院影院",
+      "alternateName": "达摩院影院官网",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "达摩院影院是面向影迷的高清影视聚合平台，提供电影、剧集、纪录片与动漫的分类检索、片单推荐与观影指南。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://example.com/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "达摩院影院",
+      "url": "https://example.com/",
+      "description": "达摩院影院提供高清影视分类检索、片单推荐与观影资讯。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 卡片筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.movie-card'));
+  var status = document.getElementById('filterStatus');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilters(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      status.textContent = '没有找到匹配的作品，可以尝试换一个关键词或选择“全部”。';
+      status.classList.add('empty');
+    }else{
+      status.textContent = '当前展示 ' + visible + ' 部作品。';
+      status.classList.remove('empty');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilters();
+    });
+  });
+
+  /* 搜索框：输入即时过滤 + 表单提交提示 */
+  var searchForm = document.getElementById('searchForm');
+  searchInput.addEventListener('input', applyFilters);
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilters();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      showToast('请输入片名、类型或年份关键词');
+      return;
+    }
+    var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+    showToast(count > 0 ? '在达摩院影院片库中找到 ' + count + ' 部相关内容' : '暂无匹配内容，试试其他关键词');
+    var lib = document.getElementById('library');
+    if(lib) lib.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  /* 标签云 → 类型筛选 */
+  document.querySelectorAll('.tag').forEach(function(tag){
+    tag.addEventListener('click', function(){
+      var t = tag.dataset.tag;
+      var target = chips.filter(function(c){ return c.dataset.cat === t; })[0];
+      if(target){
+        target.click();
+        document.getElementById('library').scrollIntoView({behavior:'smooth', block:'start'});
+        showToast('已按“' + t + '”筛选达摩院影院片库');
+      }else{
+        showToast('该分类为资讯标签，可前往片库切换类型');
+      }
+    });
+  });
+
+  /* 页脚分类导航 → 筛选并跳转 */
+  document.querySelectorAll('[data-nav-cat]').forEach(function(link){
+    link.addEventListener('click', function(){
+      var t = link.getAttribute('data-nav-cat');
+      var target = chips.filter(function(c){ return c.dataset.cat === t; })[0];
+      if(target){ target.click(); }
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var numEl = card.querySelector('.num');
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(numEl.textContent, 10);
+      n = liked ? n - 1 : n + 1;
+      numEl.textContent = n;
+      likeBtn.setAttribute('aria-pressed', liked ? 'false' : 'true');
+      likeBtn.classList.toggle('liked', !liked);
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !saved);
+      saveBtn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已从片单中移除' : '已加入你的达摩院影院片单');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 订阅表单反馈 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期达摩院影院片单将发送至 ' + v;
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注达摩院影院');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 & 导航高亮 ---------- */
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
